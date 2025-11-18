@@ -1,0 +1,102 @@
+.admin-users {
+  padding: 24px 0;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 20px;
+  background: var(--amazon-white);
+  border-radius: 8px;
+  border: 1px solid var(--amazon-border);
+}
+
+.page-header h1 {
+  color: var(--amazon-text);
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.filters-section {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  padding: 16px;
+  background: var(--amazon-white);
+  border-radius: 8px;
+  border: 1px solid var(--amazon-border);
+}
+
+.search-form {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  min-width: 320px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--amazon-border);
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--amazon-orange);
+  box-shadow: 0 0 3px 2px rgba(255, 153, 0, 0.1);
+}
+
+.role-filter {
+  padding: 10px 12px;
+  border: 1px solid var(--amazon-border);
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: var(--amazon-white);
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.role-filter:hover {
+  border-color: var(--amazon-orange);
+}
+
+.sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.15s;
+}
+
+.sortable:hover {
+  background-color: #F7FAFA;
+}
+
+.role-badge {
+  padding: 5px 12px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.role-system_admin {
+  background-color: #10B981;
+  color: white;
+}
+
+.role-normal_user {
+  background-color: #4B5563;
+  color: white;
+}
+
+.role-store_owner {
+  background-color: #6B7280;
+  color: white;
+}

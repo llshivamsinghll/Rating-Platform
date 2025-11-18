@@ -1,0 +1,22 @@
+.admin-stores {
+  padding: 24px 0;
+}
+
+.rating {
+  color: var(--amazon-orange);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.no-rating {
+  color: #999999;
+  font-style: italic;
+  font-size: 13px;
+}
+
+table td small {
+  color: var(--amazon-text-light);
+  font-size: 13px;
+}
